@@ -3,3 +3,8 @@ Changelog:
 11:45 AM
 
 - Fixed the "signal is already connected to given callable" error.
+
+2:55 PM
+
+- ACTUALLY fixed the "signal is already connected to given callable" error. The previous "fix" barely worked, because sometimes (on every 2nd frame) you wouldn't leave the bed properly.
+  Instead, it would bring you to the camera for the in-game PC.
