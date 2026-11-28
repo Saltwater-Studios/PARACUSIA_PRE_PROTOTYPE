@@ -1,0 +1,5 @@
+Changelog:
+
+11:45 AM
+
+- Fixed the "signal is already connected to given callable" error.
