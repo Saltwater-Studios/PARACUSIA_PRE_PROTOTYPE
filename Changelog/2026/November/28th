@@ -8,3 +8,7 @@ Changelog:
 
 - ACTUALLY fixed the "signal is already connected to given callable" error. The previous "fix" barely worked, because sometimes (on every 2nd frame) you wouldn't leave the bed properly.
   Instead, it would bring you to the camera for the in-game PC.
+
+10:30 OM
+
+- Replaced some "if" statements with "match" (a.k.a., "switch" in other coding lanuguages).
