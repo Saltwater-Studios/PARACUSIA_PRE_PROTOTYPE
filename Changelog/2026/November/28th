@@ -9,6 +9,11 @@ Changelog:
 - ACTUALLY fixed the "signal is already connected to given callable" error. The previous "fix" barely worked, because sometimes (on every 2nd frame) you wouldn't leave the bed properly.
   Instead, it would bring you to the camera for the in-game PC.
 
-10:30 OM
+10:30 PM
 
 - Replaced some "if" statements with "match" (a.k.a., "switch" in other coding lanuguages).
+
+
+(I forgot the exact time, but it sometime on the 28th of November [the day of this changelog])
+
+- Reduced the security camera quality from 0.75 to 0.5 (I will add a setting to change the quality of the security cameras eventually).
