@@ -9,3 +9,8 @@ Changelog:
 - Added "subtle" setting to SSR (may change later on).
 - Changed the base's floor tiling color and normal map intensity.
 - Removed shadow-casting ability from things that wouldn't cast noticable shadows.
+
+2:30 PM
+
+- Removed shadow casting ability from light switches.
+- Removed global illumination ability from light switches.
