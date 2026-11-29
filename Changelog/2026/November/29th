@@ -1,6 +1,10 @@
 Changelog:
 
-2:15
+1:15 PM(?)
+
+- Slightly changed the "material roughness" value of the room surrounding the mining pit elevator (surface area).
+
+2:15 PM
 
 - Added "subtle" setting to SSR (may change later on).
 - Changed the base's floor tiling color and normal map intensity.
