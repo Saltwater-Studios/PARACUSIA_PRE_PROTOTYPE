@@ -1,4 +1,11 @@
 Changelog:
 
+6:20 AM
+
 - Made a backup of current version.
 - Updated Godot to 4.8.
+- Added contact shadows (a.k.a., screen-space shadows).
+
+6:30 AM
+
+- Disabled global illumination for the flashlight and lantern.
